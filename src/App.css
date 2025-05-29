@@ -43,12 +43,6 @@
   }
 }
 
-body {
-  margin: auto;
-  font-family: var(--Font-Family-Primary);
-  color: var(--color-text-primary-light);
-}
-
 * {
   margin: 0;
   padding: 0;
@@ -73,6 +67,19 @@ body {
 ul {
   list-style: none;
 }
+
+
+body {
+  margin: auto;
+  font-family: var(--Font-Family-Primary);
+  color: var(--color-text-primary-light);
+}
+
+#root {
+  max-width: 1440px;
+  margin: auto;
+}
+
 
 a {
   text-decoration: none;

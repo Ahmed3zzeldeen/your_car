@@ -1,5 +1,7 @@
 header {
   width: 100%;
+  max-width: 1440px;
+  margin: auto;
   height: 6rem;
   color: var(--color-text-primary-light);
   position: fixed;

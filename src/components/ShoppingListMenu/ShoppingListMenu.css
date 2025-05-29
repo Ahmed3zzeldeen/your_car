@@ -14,6 +14,7 @@
   transition: 0.5s;
   z-index: 995;
   transform: translateX(100%);
+  opacity: 0;
 }
 
 @media (max-width: 400px) {
@@ -35,6 +36,7 @@
 
 span.shopping-icon.open + .shopping-list-menu {
   transform: translateX(0);
+  opacity: 1;
 }
 
 .shopping-list-menu .delete-all-btn {
